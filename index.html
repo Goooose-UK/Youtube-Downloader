@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Downloader</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/yt-convert@1.0.0/dist/yt-convert.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 YouTube Downloader</h1>
+        <div class="input-group">
+            <input type="url" id="urlInput" placeholder="Paste YouTube URL here" required>
+            <select id="formatSelect">
+                <option value="mp4">MP4 (Video)</option>
+                <option value="mp3">MP3 (Audio)</option>
+                <option value="wav">WAV (High-Quality Audio)</option>
+            </select>
+            <button id="downloadBtn">Download</button>
+        </div>
+        <div id="status"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
